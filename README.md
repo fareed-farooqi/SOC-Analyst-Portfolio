@@ -1,6 +1,6 @@
-#Fareed Farooqi | SOC Analyst Portfolio
+# Fareed Farooqi | SOC Analyst Portfolio
 
-##About Me
+## About Me
 
 I am an aspiring SOC Analyst focused on Blue Team operations, cybersecurity fundamentals, and security monitoring.
 
@@ -13,7 +13,7 @@ I am developing practical skills in:
 - Incident Detection and Response
 - Threat Intelligence
 
-##Tools & Technologies
+## Tools & Technologies
 
 - Splunk
 - Wireshark
@@ -21,7 +21,7 @@ I am developing practical skills in:
 - Kali Linux
 - Windows Event Logs
 
-##Hands-on Projects
+## Hands-on Projects
 
 My practical investigations and SOC projects will be documented here as I progress.
 
